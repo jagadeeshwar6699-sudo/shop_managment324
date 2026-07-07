@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="shop.xsl"?>
+<Shop>
+    <Products>
+        <Product>
+            <ProductID>1</ProductID>
+            <ProductName>Laptop</ProductName>
+            <Price>65000.0</Price>
+            <Quantity>10</Quantity>
+        </Product>
+        <Product>
+            <ProductID>2</ProductID>
+            <ProductName>Mouse</ProductName>
+            <Price>500.0</Price>
+            <Quantity>100</Quantity>
+        </Product>
+        <Product>
+            <ProductID>3</ProductID>
+            <ProductName>Keyboard</ProductName>
+            <Price>1200.0</Price>
+            <Quantity>50</Quantity>
+        </Product>
+        <Product>
+            <ProductID>4</ProductID>
+            <ProductName>Monitor</ProductName>
+            <Price>15000.0</Price>
+            <Quantity>20</Quantity>
+        </Product>
+        <Product>
+            <ProductID>5</ProductID>
+            <ProductName>Printer</ProductName>
+            <Price>9000.0</Price>
+            <Quantity>15</Quantity>
+        </Product>
+        <Product>
+            <ProductID>6</ProductID>
+            <ProductName>speaker</ProductName>
+            <Price>2500.0</Price>
+            <Quantity>30</Quantity>
+        </Product>
+        <Product>
+            <ProductID>11</ProductID>
+            <ProductName>radio</ProductName>
+            <Price>5000.0</Price>
+            <Quantity>10</Quantity>
+        </Product>
+    </Products>
+    <Orders>
+        <Order>
+            <OrderID>101</OrderID>
+            <ProductID>1</ProductID>
+            <OrderQty>2</OrderQty>
+            <OrderDate>2026-07-07 00:30:13</OrderDate>
+        </Order>
+        <Order>
+            <OrderID>102</OrderID>
+            <ProductID>2</ProductID>
+            <OrderQty>5</OrderQty>
+            <OrderDate>2026-07-07 00:30:13</OrderDate>
+        </Order>
+        <Order>
+            <OrderID>103</OrderID>
+            <ProductID>3</ProductID>
+            <OrderQty>3</OrderQty>
+            <OrderDate>2026-07-07 00:30:13</OrderDate>
+        </Order>
+        <Order>
+            <OrderID>104</OrderID>
+            <ProductID>4</ProductID>
+            <OrderQty>1</OrderQty>
+            <OrderDate>2026-07-07 00:30:13</OrderDate>
+        </Order>
+        <Order>
+            <OrderID>105</OrderID>
+            <ProductID>5</ProductID>
+            <OrderQty>2</OrderQty>
+            <OrderDate>2026-07-07 00:30:13</OrderDate>
+        </Order>
+    </Orders>
+</Shop>

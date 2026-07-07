@@ -1,0 +1,315 @@
+/* ===== General ===== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#eef2f7;
+}
+
+/* ===== Navbar ===== */
+
+.navbar{
+    background:#1f2937;
+    color:white;
+    text-align:center;
+    font-size:30px;
+    font-weight:bold;
+    padding:20px;
+    letter-spacing:1px;
+}
+
+/* ===== Menu ===== */
+
+.menu{
+    background:#2563eb;
+    text-align:center;
+    padding:15px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    padding:10px 18px;
+    margin:6px;
+    display:inline-block;
+    border-radius:5px;
+    transition:.3s;
+    font-weight:bold;
+}
+
+.menu a:hover{
+    background:white;
+    color:#2563eb;
+}
+
+/* ===== Container ===== */
+
+.container{
+    width:90%;
+    margin:auto;
+    margin-top:30px;
+}
+
+/* ===== Cards ===== */
+
+.card{
+
+    background:white;
+
+    width:250px;
+
+    display:inline-block;
+
+    margin:15px;
+
+    padding:25px;
+
+    text-align:center;
+
+    border-radius:10px;
+
+    box-shadow:0px 4px 12px rgba(0,0,0,.2);
+
+}
+
+.card h2{
+
+    color:#2563eb;
+
+    margin-bottom:15px;
+
+}
+
+.card h1{
+
+    color:#333;
+
+}
+
+/* ===== Forms ===== */
+
+form{
+
+    width:450px;
+
+    margin:auto;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:10px;
+
+    box-shadow:0px 5px 15px rgba(0,0,0,.2);
+
+}
+
+label{
+
+    font-weight:bold;
+
+}
+
+input{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-top:8px;
+
+    margin-bottom:20px;
+
+    border:1px solid #ccc;
+
+    border-radius:5px;
+
+    font-size:16px;
+
+}
+.edit-btn{
+
+background:#f59e0b;
+
+color:white;
+
+padding:8px 12px;
+
+text-decoration:none;
+
+border-radius:5px;
+
+margin-right:5px;
+
+}
+
+.edit-btn:hover{
+
+background:#d97706;
+
+}
+
+.delete-btn{
+
+background:#dc2626;
+
+color:white;
+
+padding:8px 12px;
+
+text-decoration:none;
+
+border-radius:5px;
+
+}
+
+.delete-btn:hover{
+
+background:#b91c1c;
+
+}
+.success-message{
+
+    background:#d4edda;
+
+    color:#155724;
+
+    border:1px solid #c3e6cb;
+
+    padding:15px;
+
+    margin-bottom:20px;
+
+    border-radius:6px;
+
+    text-align:center;
+
+    font-weight:bold;
+
+}
+/* ===== Buttons ===== */
+
+button{
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 25px;
+
+    font-size:16px;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#1d4ed8;
+
+}
+
+/* ===== Tables ===== */
+
+table{
+
+    width:100%;
+
+    background:white;
+
+    border-collapse:collapse;
+
+    box-shadow:0px 4px 12px rgba(0,0,0,.15);
+
+}
+
+th{
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:15px;
+
+}
+
+td{
+
+    padding:12px;
+
+    text-align:center;
+
+    border-bottom:1px solid #ddd;
+
+}
+
+tr:hover{
+
+    background:#f3f4f6;
+
+}
+
+/* ===== Headings ===== */
+
+h2{
+
+    text-align:center;
+
+    color:#1f2937;
+
+    margin-bottom:20px;
+
+}
+
+/* ===== Paragraph ===== */
+
+p{
+
+    text-align:center;
+
+    font-size:18px;
+
+    margin:20px;
+
+}
+
+/* ===== Home Button ===== */
+
+.home-btn{
+
+    display:block;
+
+    width:220px;
+
+    margin:25px auto;
+
+    background:#16a34a;
+
+    color:white;
+
+    text-align:center;
+
+    padding:12px;
+
+    border-radius:5px;
+
+    text-decoration:none;
+
+}
+
+.home-btn:hover{
+
+    background:#15803d;
+
+}

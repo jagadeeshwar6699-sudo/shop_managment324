@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Products</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="navbar">
+
+    Shop Management System
+
+</div>
+
+<div class="menu">
+
+    <a href="/">Dashboard</a>
+    <a href="/products">Products</a>
+    <a href="/orders">Orders</a>
+    <a href="/add-product">Add Product</a>
+    <a href="/update-product">Update</a>
+    <a href="/delete-product">Delete</a>
+    <a href="/search-product">Search</a>
+    <a href="/generate-xml">Generate XML</a>
+
+</div>
+
+<div class="container">
+{% with messages = get_flashed_messages(with_categories=true) %}
+
+{% if messages %}
+
+    {% for category, message in messages %}
+
+        <div class="success-message">
+
+            {{ message }}
+
+        </div>
+
+    {% endfor %}
+
+{% endif %}
+
+{% endwith %}
+<h2>Product Details</h2>
+
+<table>
+
+<tr>
+
+<th>Product ID</th>
+<th>Product Name</th>
+<th>Price</th>
+<th>Quantity</th>
+<th>Actions</th>
+
+</tr>
+
+{% for product in products %}
+
+<tr>
+
+<td>{{ product.product_id }}</td>
+
+<td>{{ product.product_name }}</td>
+
+<td>₹ {{ product.price }}</td>
+
+<td>{{ product.quantity }}</td>
+
+<td>
+
+<a class="edit-btn"
+href="/update-product?id={{ product.product_id }}">
+
+Edit
+
+</a>
+
+<a class="delete-btn"
+href="/delete-product?id={{ product.product_id }}">
+
+Delete
+
+</a>
+
+</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+</div>
+
+</body>
+
+</html>

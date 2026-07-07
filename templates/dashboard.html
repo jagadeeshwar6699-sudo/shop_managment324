@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="navbar">
+
+    Shop Management System
+
+</div>
+
+<div class="menu">
+
+    <a href="/">Dashboard</a>
+
+    <a href="/products">Products</a>
+
+    <a href="/orders">Orders</a>
+
+    <a href="/add-product">Add Product</a>
+
+    <a href="/update-product">Update</a>
+
+    <a href="/delete-product">Delete</a>
+
+    <a href="/search-product">Search</a>
+
+    <a href="/generate-xml">Generate XML</a>
+
+</div>
+
+<div class="container">
+
+    <h2>Dashboard</h2>
+
+    <div class="dashboard">
+
+        <div class="card">
+
+            <h3>Total Products</h3>
+
+            <h1>{{ total_products }}</h1>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Total Orders</h3>
+
+            <h1>{{ total_orders }}</h1>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Inventory Value</h3>
+
+            <h1>₹ {{ inventory_value }}</h1>
+
+        </div>
+
+    </div>
+
+    <br><br>
+
+    <h2>Quick Actions</h2>
+
+    <div class="actions">
+
+        <a class="action-btn" href="/products">📦 View Products</a>
+
+        <a class="action-btn" href="/orders">📄 View Orders</a>
+
+        <a class="action-btn" href="/add-product">➕ Add Product</a>
+
+        <a class="action-btn" href="/update-product">✏️ Update Product</a>
+
+        <a class="action-btn" href="/delete-product">❌ Delete Product</a>
+
+        <a class="action-btn" href="/search-product">🔍 Search Product</a>
+
+        <a class="action-btn" href="/generate-xml">📄 Generate XML</a>
+
+    </div>
+
+</div>
+
+<footer>
+
+    Shop Management System | Developed using Flask & Oracle Database
+
+</footer>
+
+</body>
+
+</html>

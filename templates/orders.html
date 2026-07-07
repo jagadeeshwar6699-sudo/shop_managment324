@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Orders</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="navbar">
+    Shop Management System
+</div>
+
+<div class="menu">
+
+    <a href="/">Dashboard</a>
+    <a href="/products">Products</a>
+    <a href="/orders">Orders</a>
+    <a href="/add-product">Add Product</a>
+    <a href="/update-product">Update</a>
+    <a href="/delete-product">Delete</a>
+    <a href="/search-product">Search</a>
+    <a href="/generate-xml">Generate XML</a>
+
+</div>
+
+<div class="container">
+
+<h2>Order Details</h2>
+
+<table>
+
+    <tr>
+        <th>Order ID</th>
+        <th>Product ID</th>
+        <th>Quantity</th>
+        <th>Order Date</th>
+    </tr>
+
+    {% for order in orders %}
+
+    <tr>
+
+        <td>{{ order.order_id }}</td>
+        <td>{{ order.product_id }}</td>
+        <td>{{ order.order_qty }}</td>
+        <td>{{ order.order_date }}</td>
+
+    </tr>
+
+    {% endfor %}
+
+</table>
+
+</div>
+
+</body>
+
+</html>
